@@ -1,7 +1,7 @@
 # Tere tulemast Arg Pardi imelisele veebilehele!
 
 ## Tutvustus
-Veebilehe projekt sündis tartu Ülikooli informaatika kursuse "Sissejuhatus erialasse" raames. Veebilehe eesmärk on olla bändi Arg Part tutvustav leht. Sisaldab bändi tutvustust, bändiliikmete tutvustusi, bändi loomingut, pilte ja videoid ning kontaktandmeid. Projektis osalejate eesmärk oli luua n-ö halva stiiliga veebileht, mis mõjub noortepäraselt ja meemiselt.
+Veebilehe projekt sündis Tartu Ülikooli informaatika kursuse "Sissejuhatus erialasse" raames. Veebilehe eesmärk on olla bändi Arg Part tutvustav leht. Sisaldab bändi tutvustust, bändiliikmete tutvustusi, bändi loomingut, pilte ja videoid ning kontaktandmeid. Projektis osalejate eesmärk oli luua n-ö halva stiiliga veebileht, mis mõjub noortepäraselt ja meemiselt.
 ## Loojad:
 * Rasmus Talioja
 * Karl Vilhelm Valter
